@@ -941,6 +941,7 @@ void loop() {
           }
         }
 #endif
+        break;
       case EXT_MODE_TIMESET:
         renderer.clearScreenBuffer(matrix);
         renderer.setMinutes(rtc.getHours() + settings.getTimeShift(), rtc.getMinutes(), settings.getLanguage(), matrix);
